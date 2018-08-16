@@ -56,6 +56,8 @@ Las direcciones IP mediante este direccionamiento se han agotado por lo que se p
 Permite a los usuarios de red utilizar nombre jerarquicos sencillos para comunicarse entre si, en vez de usar directamente direcciones IP. Las aplicaciones como: browsers, servidores Web, FTP y telnet, utilizan DNS.
 El DNS se compone de tres partes: resolutores, servidor de nombres y el espacio de nombres de dominio.
 
+![](https://sistemas.com/termino/wp-content/uploads/DNS.png)
+
 
 #
 
