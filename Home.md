@@ -58,6 +58,24 @@ El DNS se compone de tres partes: resolutores, servidor de nombres y el espacio 
 
 ![](https://sistemas.com/termino/wp-content/uploads/DNS.png)
 
+## Factory Methods
 
-#
+Los "Métodos de fábrica" de una clase, son aquellos métodos estáticos que devuelven una instancia de esa misma clase. Los Factory Methods de la clase InetAddress son:
+
+* static InetAddress getLocalHost() throws UnkownHostException
+* static InetAddress getByName(String host $"el nombre o su dirección"$) throws UnknownHostException
+* static InetAddress[] getAllByName(String host) throws UnkownHostException
+
+## Introspección: Métodos de Instancia
+* byte[] getAddress() | Devuelve un arreglo de bytes correspondientes a la dirección IP representada por este objeto 
+* InetAddress.
+* String getHostName()
+* String getHostAddress()
+* boolean isMulticastAddress()
+* String toString()
+* boolean equals(Object other)
+## Excepciones
+* UnknownHostException: subclase de IOExcpetion. Indica que el host no pudo identificarse satisfactoriamente.
+* SecurityException: puede lanzarse si el SecurityManager no permite una operación específica.
+
 
