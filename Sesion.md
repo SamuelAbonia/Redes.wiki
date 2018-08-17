@@ -23,3 +23,9 @@ Para los protocolos cada capa decide que protocolos usar siempre y cuando entreg
 * De modo contrario el modelo TCP/IP comenzó con los protocolos y luego el modelo el cual encajo perfectamente con los protocolos. El único problema que existía era que el TCP/IP no encajaba con ninguna otra pila de protocolos. Por tanto, no servia para describir otras redes que no tuvieran el protocolo TCP/IP.
 
 * El Modelo OSI tiene 7 capas mientras que el TCP/IP , ambos tiene capa red, transporte, y aplicación, pero las demás son diferentes
+
+* Hay otra diferencia en el área de la comunicación sin conexión frente a la comunicación orientada
+a conexión. El modelo OSI soporta ambos tipos de comunicación en la capa de red, pero sólo la comunicación orientada a conexión en la capa de transporte, en donde es más importante (ya que el servicio
+de transporte es visible a los usuarios). El modelo TCP/IP sólo soporta un modo en la capa de red (sin
+conexión) pero soporta ambos en la capa de transporte, de manera que los usuarios tienen una alternativa,
+que es muy importante para los protocolos simples de petición-respuesta.
