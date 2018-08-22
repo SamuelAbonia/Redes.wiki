@@ -8,4 +8,4 @@ Cliente/servidor divide el procesamiento entre:
 * Servidor: Donde se encuentran los servicios (Bases de datos y/o aplicaciones)
 * Red: Tanto cliente como servidor deben estar conectados a un medio de comunicación.
 
-
+![](https://i.ytimg.com/vi/49zdlyLSwhQ/maxresdefault.jpg)
