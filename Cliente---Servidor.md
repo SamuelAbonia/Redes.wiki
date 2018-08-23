@@ -100,3 +100,18 @@ El cliente conoce el nombre del host del servidor y el numero del puerto al que 
 
 **Socket en el cliente**: Class --> Socket (mensaje)
 **Socket en el servidor**: Class --> ServerSocket (escucha)
+
+**Constructores:**
+
+* Socket (String equipo, int numeroPuerto) throws IOException
+* Socket (InetAddress direccion, int numeroPuerto) throws IOException
+* Socket (String equipo, int numeroPuerto, InetAddress direccionLocal, int puerto local) throws IOException
+* Socket (InetAddress direccion, int puerto, InetAddress direccionLocal, int puerto local) throws IOException
+
+**Métodos de instancia:**
+* InputStream getInputStream()throws IOException
+* OutputStream getOutputStream() throws IOException
+* void close()
+* InetAddress getInetAddress()
+* int getPort()
+* InetAddress getLocalAddress()
