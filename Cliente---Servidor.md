@@ -66,4 +66,37 @@ En este nivel la información que requiere el Cliente puede estar separada en va
 1. Debe conocerse la dirección IP de ambos equipos
 2. Debe Conocerse cual proceso requiere el mensaje en el equipo receptor, para esto se necesita el puerto.
 3. Que protocolo se requiere para el intercambio de datos TCP o UDP.
+4. Canal de comunicación que permita el flujo de datos.
+5. Se debe establecer si la comunicación se da entre un solo cliente y un solo servidor o si un servidor permitirá clientes concurrentes. (multihilos)
 
+## Puerto
+
+Es un número entre 0 y 65.536, que permite identificar a un proceso de un computador.(ftp 21, telnet 23)
+
+Existen dos esquemas de asignación de puertos:
+* Asignación universal: números fijos de puertos para los procesos.(Well know ports)
+* Asignación dinámica: el receptor asigna los puertos a los procesos.
+
+## Socket
+
+Es un conector de red. Es el extremo de un enlace de comunicación de dos vías entre dos programas que se ejecutan en la red.
+
+Una aplicación crea un Socket al especificar los siguientes elementos:
+* IP del equipo
+* El puerto 
+* Tipo de servicio (UDP ó TCP)
+
+Debido a esto los servidores pueden atender a varios clientes al tiempo por el mismo puerto utilizando procesos multi-hilo o otros mecanismos para manejar operaciones de entrada y salida simultáneas.
+
+### Socket al lado del servidor
+El servidor esta en una sola computadora que tiene un socket enlazado a un número especifico de puertos. El servidor solo espera en el socket una solicitud.
+
+### Socket al lado del cliente
+
+El cliente conoce el nombre del host del servidor y el numero del puerto al que esta conectado el servidor, se asigna un puerto local para establecer la conexión con el servidor.
+
+
+## Socket en JAVA
+
+**Socket en el cliente**: Class --> Socket (mensaje)
+**Socket en el servidor**: Class --> ServerSocket (escucha)
