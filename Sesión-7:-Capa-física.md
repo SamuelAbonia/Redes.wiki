@@ -39,4 +39,10 @@ Por encima de los 100 MHz, las ondas viajan en línea recta y en consecuencia, s
 
 Se utilizan para la comunicación telefónica de larga distancia, los teléfonos móviles, la distribución de la televisión
 
+## Transmisión Infrarroja
 
+Las ondas infrarrojas no guiadas se usan mucho para la comunicación de corto alcance. El control remoto de los televisores, grabadoras de vídeo y estéreos utilizan comunicación infrarroja, pero esta tienen un gran problema y es que: no atraviesan objetos sólidos.
+
+## Transmisión por ondas de luz
+
+Una aplicación más moderna es conectar las redes LAN de dos edificios mediante láser montados en sus azoteas. La señalización óptica mediante láser es de naturaleza unidireccional, por lo que cada extremo necesita su propio láser y su propio fotodetector.
